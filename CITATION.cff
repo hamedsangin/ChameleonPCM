@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software itself and the paper that describes it."
+title: "ChameleonPCM v0.2: open-source core of the ChameleonPCM Grasshopper plugin for PCM simulation in EnergyPlus"
+type: software
+version: 0.2.0
+date-released: "2026-12-16"
+license: MIT
+authors:
+  - family-names: "Sangin"
+    given-names: "Hamed"
+    affiliation: "Politecnico di Torino, DIATI"
+  - family-names: "Haghighatnejad Chobari"
+    given-names: "Kiana"
+    affiliation: "Politecnico di Torino / MAD Ingegneria srl"
+repository-code: "https://github.com/hamedsangin/ChameleonPCM"
+url: "https://www.food4rhino.com/en/app/chameleonpcm"
+keywords:
+  - phase change materials
+  - EnergyPlus
+  - Grasshopper
+  - building energy simulation
+preferred-citation:
+  type: article
+  title: "A climate-adaptive multi-objective optimization framework for PCM-integrated office buildings using the ChameleonPCM plugin"
+  authors:
+    - family-names: "Sangin"
+      given-names: "Hamed"
+    - family-names: "Haghighatnejad Chobari"
+      given-names: "Kiana"
+    - family-names: "Sangin"
+      given-names: "Reza"
+    - family-names: "Bilardo"
+      given-names: "Matteo"
+  journal: "Energy Reports"
+  year: 2026
+  # DOI: fill in after acceptance/publication
