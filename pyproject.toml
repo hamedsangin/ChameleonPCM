@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "chameleonpcm-core"
 version = "0.2.0"
-description = "Open-source core of ChameleonPCM v0.2: EnergyPlus PCM material generation and IDF patching, as used in the ChameleonPCM paper."
+description = "Open-source core of ChameleonPCM v0.2: EnergyPlus PCM material generation and IDF patching, with stand-alone curve validation."
 readme = "README.md"
 requires-python = ">=3.8"
 license = { text = "MIT" }
@@ -30,7 +30,7 @@ dev = ["pytest>=7.0"]
 [project.urls]
 Homepage = "https://www.food4rhino.com/en/app/chameleonpcm"
 Source = "https://github.com/hamedsangin/ChameleonPCM"
-Paper = "https://doi.org/<to-be-assigned-on-publication>"
+Archive = "https://doi.org/10.5281/zenodo.25529229"
 
 [tool.setuptools.packages.find]
 where = ["src"]
