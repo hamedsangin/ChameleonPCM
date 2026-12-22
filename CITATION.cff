@@ -3,6 +3,7 @@ message: "If you use this software, please cite both the software itself and the
 title: "ChameleonPCM v0.2: open-source core of the ChameleonPCM Grasshopper plugin for PCM simulation in EnergyPlus"
 type: software
 version: 0.2.0
+doi: 10.5281/zenodo.25529229
 date-released: "2026-12-16"
 license: MIT
 authors:

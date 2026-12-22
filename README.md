@@ -2,6 +2,8 @@
 
 # ChameleonPCM
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25529229.svg)](https://doi.org/10.5281/zenodo.25529229)
+
 **Phase Change Materials (PCM) for EnergyPlus, inside Grasshopper with Honeybee / Ladybug Tools.**
 
 ChameleonPCM turns PCM datasheet values into EnergyPlus-ready definitions
